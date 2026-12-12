@@ -12,7 +12,7 @@
 
 ### 2. Data Acquisition
 - Downloads historical closing price data for various equity indices and ETFs.
-- Tickers included: EWI, EWJ, EWW, ISF.L, MCHI, SMICHA.SW, SPY, VEA, VNM, VT, VWO, plus gold exposure via SGLD.L (Invesco Physical Gold ETC, the gold ETC with the longest price history on Yahoo Finance).
+- Tickers included: EWI, EWJ, EWW, ISF.L, MCHI, SMICHA.SW, SPY, VEA, VNM, VT, VWO, SGLD.L.
 - Data covers a long historical range, from early 1990s to 2025.
 - Prices are stored in a DataFrame with dates as the index.
 - Allow to use a `reference_price` for the analysis
