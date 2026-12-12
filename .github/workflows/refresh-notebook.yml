@@ -26,18 +26,16 @@ jobs:
         with:
           python-version: '3.13'
 
-      - name: Install notebook dependencies
-        run: |
-          python -m pip install nbconvert ipykernel yfinance pandas matplotlib seaborn jinja2
+      - uses: astral-sh/setup-uv@v7
 
       - name: Execute notebook and save outputs
         run: |
-          jupyter nbconvert --to notebook --execute --inplace \
+          uv run --locked jupyter nbconvert --to notebook --execute --inplace \
             --ExecutePreprocessor.timeout=120 "$NOTEBOOK"
 
       - name: Verify that each ETF has price data
         run: |
-          python - <<'PY'
+          uv run --locked python - <<'PY'
           import ast
           import os
           import re
