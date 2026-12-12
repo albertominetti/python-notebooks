@@ -5,14 +5,17 @@
 [Rolling_returns_in_5_years_with_distribution_summary.ipynb](Rolling_returns_in_5_years_with_distribution_summary.ipynb) performs financial data analysis focusing on rolling returns over 5-year periods for various market indices and ETFs. Here is a summary of the key content and steps in the notebook:
 
 ### 1. Setup and Imports
-- Installs the `yfinance` library for downloading financial data.
-- Imports required libraries:
-  - `yfinance` for fetching historical market data.
-  - `pandas` for data manipulation and analysis.
+[Install uv](https://docs.astral.sh/uv/getting-started/installation/), then run this command from the project directory:
+
+```sh
+uv run --locked jupyter lab
+```
+
+uv creates `.venv` and installs the dependencies from `uv.lock` automatically. Open the notebook in JupyterLab and run all cells.
 
 ### 2. Data Acquisition
 - Downloads historical closing price data for various equity indices and ETFs.
-- Tickers included: EWI, EWJ, EWW, ISF.L, MCHI, SMICHA.SW, SPY, VEA, VNM, VT, VWO.
+- Tickers included: EWI, EWJ, EWW, ISF.L, MCHI, SMICHA.SW, SPY, VEA, VNM, VT, VWO, SGLD.L.
 - Data covers a long historical range, from early 1990s to 2025.
 - Prices are stored in a DataFrame with dates as the index.
 - Allow to use a `reference_price` for the analysis
