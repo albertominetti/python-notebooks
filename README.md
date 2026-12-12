@@ -5,7 +5,7 @@
 [Rolling_returns_in_5_years_with_distribution_summary.ipynb](Rolling_returns_in_5_years_with_distribution_summary.ipynb) performs financial data analysis focusing on rolling returns over 5-year periods for various market indices and ETFs. Here is a summary of the key content and steps in the notebook:
 
 ### 1. Setup and Imports
-- Installs the `yfinance` library for downloading financial data.
+- Imports the `yfinance` library for downloading financial data, installing it only if it is missing.
 - Imports required libraries:
   - `yfinance` for fetching historical market data.
   - `pandas` for data manipulation and analysis.
