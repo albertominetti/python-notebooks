@@ -5,10 +5,15 @@
 [Rolling_returns_in_5_years_with_distribution_summary.ipynb](Rolling_returns_in_5_years_with_distribution_summary.ipynb) performs financial data analysis focusing on rolling returns over 5-year periods for various market indices and ETFs. Here is a summary of the key content and steps in the notebook:
 
 ### 1. Setup and Imports
-- Imports the `yfinance` library for downloading financial data, installing it into a local `.python-packages` folder only if it is missing (works also on PEP 668 "externally managed" Pythons).
-- Imports required libraries:
-  - `yfinance` for fetching historical market data.
-  - `pandas` for data manipulation and analysis.
+For local use, run these commands once from the project directory (macOS/Linux):
+
+```sh
+python3 -m venv .venv
+.venv/bin/python -m pip install ipykernel yfinance pandas matplotlib seaborn jinja2
+.venv/bin/python -m ipykernel install --user --name python-notebooks --display-name "Python (python-notebooks)"
+```
+
+Select **Python (python-notebooks)** as the kernel in Jupyter and run the notebook.
 
 ### 2. Data Acquisition
 - Downloads historical closing price data for various equity indices and ETFs.
